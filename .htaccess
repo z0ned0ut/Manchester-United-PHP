@@ -1,0 +1,6 @@
+DirectoryIndex index.php
+
+# SQL in lokalne nastavitve niso dostopni prek spleta.
+<FilesMatch "^(.*\.sql|config\.php|config\.local\.php|config\.local\.example\.php)$">
+    Require all denied
+</FilesMatch>
