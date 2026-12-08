@@ -1,6 +1,6 @@
 UPORABLJENA POMOČ IN VIRI
 
-Pri pripravi osnutka HTML, CSS, JavaScript in PHP kode ter SQL-strukture sem uporabil ChatGPT (OpenAI).
+Pri pripravi CSS, JavaScript in PHP kode ter SQL-strukture sem uporabil ChatGPT (OpenAI).
 
 Podatki o klubu:
 https://www.manutd.com/en/club/history/history-by-decade
