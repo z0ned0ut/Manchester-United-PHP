@@ -10,5 +10,5 @@ Viri slik:
 https://unsplash.com/s/photos/manchester-united
 https://www.stickpng.com/img/icons-logos-emojis/football/uk-premier-league/manchester-united-logo
 
-phpMyAdmin: http://localhost/phpmyadmin/ć
+phpMyAdmin: http://localhost/phpmyadmin/
 spletna stran: http://localhost/manchester-united/index.php
